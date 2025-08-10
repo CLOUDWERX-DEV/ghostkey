@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ghostkey"
+version = "0.1.1"
+description = "A clipboard-free text insertion tool for Linux"
+requires-python = ">=3.8"
+dependencies = [
+    "pynput>=1.7.6",
+    "python-xlib>=0.31",
+    "appdirs>=1.4.4",
+]
+
+[project.scripts]
+ghostkey = "ghostkey:main"
+ghostkey-install-desktop = "ghostkey.desktop_install:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

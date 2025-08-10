@@ -1,0 +1,59 @@
+# Python caches and artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Build outputs
+build/
+dist/
+.eggs/
+*.egg
+*.egg-info/
+
+# Pyproject/pybuild
+.pybuild/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage/pytest
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Logs
+*.log
+
+# Debian packaging outputs
+# Generated package directories and control files
+# Keep debian/control, rules, etc., but ignore build outputs
+/debian/ghostkey/
+/debian/.debhelper/
+/debian/*.debhelper
+/debian/debhelper-build-stamp
+/debian/files
+/debian/*.substvars
+/debian/ghostkey.postinst.debhelper
+/debian/ghostkey.prerm.debhelper
+
+# Built packages and metadata at repo root
+/*.deb
+/*.buildinfo
+/*.changes
+/*.dsc
+/*.tar.*
+

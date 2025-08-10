@@ -1,0 +1,8 @@
+# System packages required (do not install via pip):
+# python3-gi (PyGObject)
+# Install via: sudo apt-get install python3-gi
+
+# Python packages
+pynput>=1.7.6
+python-xlib>=0.31
+appdirs>=1.4.4
